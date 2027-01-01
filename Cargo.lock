@@ -1889,9 +1889,9 @@ checksum = "33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256"
 
 [[package]]
 name = "skim"
-version = "6.0.1"
+version = "6.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a5e197daffe09290cc2abd1c9bc8b6a89e8aee3c3706bbd4929ec7b53c80564f"
+checksum = "fcc35a01470dcb19e994ebb3871888a03463eb1882d61b7daba9bf33119889d5"
 dependencies = [
  "ansi-to-tui",
  "avt",
@@ -2051,7 +2051,7 @@ dependencies = [
  "parking_lot",
  "rustix",
  "signal-hook",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
