@@ -1889,9 +1889,9 @@ checksum = "33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256"
 
 [[package]]
 name = "skim"
-version = "6.1.0"
+version = "6.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fcc35a01470dcb19e994ebb3871888a03463eb1882d61b7daba9bf33119889d5"
+checksum = "17c3087a4784ab65f845a59ec535249cb5ebc38df8627fe1900712ae02281efe"
 dependencies = [
  "ansi-to-tui",
  "avt",
